@@ -1,0 +1,63 @@
+{
+  "data_dir": "data/bsds500_test",
+  "out_dir": "results_final",
+  "n_images": 20,
+  "seed": 42,
+  "gauss_sigma": 25.0,
+  "sp_amount": 0.05,
+  "closeup_n": 5,
+  "save_noisy": false,
+  "filters": {
+    "Gaussian": [
+      {
+        "name": "k3_s0.8",
+        "ksize": 3,
+        "sigma": 0.8
+      },
+      {
+        "name": "k5_s1.2",
+        "ksize": 5,
+        "sigma": 1.2
+      },
+      {
+        "name": "k7_s2.0",
+        "ksize": 7,
+        "sigma": 2.0
+      }
+    ],
+    "Median": [
+      {
+        "name": "k3",
+        "ksize": 3
+      },
+      {
+        "name": "k5",
+        "ksize": 5
+      },
+      {
+        "name": "k7",
+        "ksize": 7
+      }
+    ],
+    "Bilateral": [
+      {
+        "name": "d5_c25_s25",
+        "d": 5,
+        "sigma_color": 25,
+        "sigma_space": 25
+      },
+      {
+        "name": "d9_c50_s50",
+        "d": 9,
+        "sigma_color": 50,
+        "sigma_space": 50
+      },
+      {
+        "name": "d9_c75_s75",
+        "d": 9,
+        "sigma_color": 75,
+        "sigma_space": 75
+      }
+    ]
+  }
+}
